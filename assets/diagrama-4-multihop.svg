@@ -1,0 +1,51 @@
+<svg viewBox="0 0 980 300" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif">
+  <rect width="980" height="300" fill="#0E1B2B"/>
+  <defs>
+    <marker id="a4" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#FF9900"/>
+    </marker>
+  </defs>
+
+  <rect x="20" y="110" width="140" height="80" rx="8" fill="#232F3E" stroke="#4B90FF" stroke-width="2"/>
+  <text x="90" y="140" fill="#FFFFFF" font-size="12" text-anchor="middle">Cloud Storage</text>
+  <text x="90" y="158" fill="#B0B8C1" font-size="10" text-anchor="middle">arquivos chegando</text>
+  <text x="90" y="172" fill="#B0B8C1" font-size="10" text-anchor="middle">continuamente</text>
+
+  <line x1="160" y1="150" x2="230" y2="150" stroke="#FF9900" stroke-width="2" marker-end="url(#a4)"/>
+  <text x="195" y="135" fill="#8A93A0" font-size="9" text-anchor="middle">cloudFiles</text>
+
+  <rect x="230" y="105" width="150" height="90" rx="8" fill="#232F3E" stroke="#FF9900" stroke-width="2"/>
+  <text x="305" y="135" fill="#FFFFFF" font-size="12" text-anchor="middle">Auto Loader</text>
+  <text x="305" y="153" fill="#B0B8C1" font-size="10" text-anchor="middle">detecta arquivos novos</text>
+  <text x="305" y="168" fill="#B0B8C1" font-size="10" text-anchor="middle">infere schema</text>
+  <text x="305" y="181" fill="#B0B8C1" font-size="10" text-anchor="middle">incrementalmente</text>
+
+  <line x1="380" y1="150" x2="450" y2="150" stroke="#FF9900" stroke-width="2" marker-end="url(#a4)"/>
+
+  <rect x="450" y="30" width="140" height="70" rx="8" fill="#232F3E" stroke="#CD7F32" stroke-width="2"/>
+  <text x="520" y="58" fill="#FFFFFF" font-size="12" text-anchor="middle">Bronze</text>
+  <text x="520" y="76" fill="#B0B8C1" font-size="10" text-anchor="middle">raw + metadata</text>
+
+  <line x1="520" y1="100" x2="520" y2="130" stroke="#4B90FF" stroke-width="2" marker-end="url(#a4)"/>
+
+  <rect x="450" y="130" width="140" height="70" rx="8" fill="#232F3E" stroke="#C0C0C0" stroke-width="2"/>
+  <text x="520" y="158" fill="#FFFFFF" font-size="12" text-anchor="middle">Silver</text>
+  <text x="520" y="176" fill="#B0B8C1" font-size="10" text-anchor="middle">limpo, deduplicado</text>
+
+  <line x1="520" y1="200" x2="520" y2="230" stroke="#4B90FF" stroke-width="2" marker-end="url(#a4)"/>
+
+  <rect x="450" y="230" width="140" height="60" rx="8" fill="#232F3E" stroke="#FFD700" stroke-width="2"/>
+  <text x="520" y="255" fill="#FFFFFF" font-size="12" text-anchor="middle">Gold</text>
+  <text x="520" y="273" fill="#B0B8C1" font-size="10" text-anchor="middle">agregado de negócio</text>
+
+  <line x1="590" y1="150" x2="660" y2="150" stroke="#4CAF50" stroke-width="2" marker-end="url(#a4)"/>
+
+  <rect x="660" y="90" width="280" height="150" rx="10" fill="#232F3E" stroke="#4CAF50" stroke-width="2"/>
+  <text x="800" y="115" fill="#FFFFFF" font-size="12" text-anchor="middle">Structured Streaming</text>
+  <text x="680" y="140" fill="#B0B8C1" font-size="10">• readStream / writeStream</text>
+  <text x="680" y="160" fill="#B0B8C1" font-size="10">• checkpoints garantem exactly-once</text>
+  <text x="680" y="180" fill="#B0B8C1" font-size="10">• trigger(availableNow=True) para batch</text>
+  <text x="680" y="200" fill="#B0B8C1" font-size="10">• conecta cada hop (bronze→silver→gold)</text>
+
+  <text x="480" y="280" fill="#8A93A0" font-size="12" text-anchor="middle"></text>
+</svg>

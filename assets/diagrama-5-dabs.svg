@@ -1,0 +1,44 @@
+<svg viewBox="0 0 960 300" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif">
+  <rect width="960" height="300" fill="#0E1B2B"/>
+  <defs>
+    <marker id="a5" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#FF9900"/>
+    </marker>
+  </defs>
+
+  <rect x="20" y="110" width="160" height="80" rx="8" fill="#232F3E" stroke="#4B90FF" stroke-width="2"/>
+  <text x="100" y="140" fill="#FFFFFF" font-size="12" text-anchor="middle">Repositório Git</text>
+  <text x="100" y="158" fill="#B0B8C1" font-size="10" text-anchor="middle">databricks.yml</text>
+  <text x="100" y="172" fill="#B0B8C1" font-size="10" text-anchor="middle">+ código do pipeline</text>
+
+  <line x1="180" y1="150" x2="250" y2="150" stroke="#FF9900" stroke-width="2" marker-end="url(#a5)"/>
+  <text x="215" y="135" fill="#8A93A0" font-size="9" text-anchor="middle">bundle deploy</text>
+
+  <rect x="250" y="100" width="170" height="100" rx="10" fill="#232F3E" stroke="#FF9900" stroke-width="3"/>
+  <text x="335" y="130" fill="#FFFFFF" font-size="12" text-anchor="middle">Databricks Asset</text>
+  <text x="335" y="147" fill="#FFFFFF" font-size="12" text-anchor="middle">Bundle (DAB)</text>
+  <text x="335" y="167" fill="#B0B8C1" font-size="10" text-anchor="middle">empacota jobs, pipelines</text>
+  <text x="335" y="181" fill="#B0B8C1" font-size="10" text-anchor="middle">e configs por ambiente</text>
+
+  <line x1="420" y1="130" x2="490" y2="90" stroke="#4B90FF" stroke-width="1.5" marker-end="url(#a5)"/>
+  <line x1="420" y1="170" x2="490" y2="210" stroke="#4B90FF" stroke-width="1.5" marker-end="url(#a5)"/>
+
+  <rect x="490" y="50" width="180" height="70" rx="8" fill="#232F3E" stroke="#4B90FF" stroke-width="2"/>
+  <text x="580" y="78" fill="#FFFFFF" font-size="12" text-anchor="middle">Workspace dev</text>
+  <text x="580" y="96" fill="#B0B8C1" font-size="10" text-anchor="middle">target: dev</text>
+
+  <rect x="490" y="180" width="180" height="70" rx="8" fill="#232F3E" stroke="#4CAF50" stroke-width="2"/>
+  <text x="580" y="208" fill="#FFFFFF" font-size="12" text-anchor="middle">Workspace prod</text>
+  <text x="580" y="226" fill="#B0B8C1" font-size="10" text-anchor="middle">target: prod</text>
+
+  <line x1="670" y1="85" x2="730" y2="120" stroke="#4B90FF" stroke-width="1.5" marker-end="url(#a5)"/>
+  <line x1="670" y1="215" x2="730" y2="180" stroke="#4CAF50" stroke-width="1.5" marker-end="url(#a5)"/>
+
+  <rect x="730" y="90" width="200" height="120" rx="10" fill="#232F3E" stroke="#FFD700" stroke-width="2"/>
+  <text x="830" y="115" fill="#FFFFFF" font-size="12" text-anchor="middle">LakeFlow Jobs</text>
+  <text x="750" y="140" fill="#B0B8C1" font-size="10">• orquestra tasks</text>
+  <text x="750" y="158" fill="#B0B8C1" font-size="10">• agenda execuções</text>
+  <text x="750" y="176" fill="#B0B8C1" font-size="10">• alerta em falha</text>
+
+  <text x="480" y="270" fill="#8A93A0" font-size="12" text-anchor="middle">Um bundle versionado no Git é implantado em múltiplos ambientes com o mesmo comando, mudando só o target</text>
+</svg>
