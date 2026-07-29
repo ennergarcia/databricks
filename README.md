@@ -504,23 +504,6 @@ WHERE regiao = current_user_regiao();
 - Habilite **Photon** em cargas SQL-intensivas — acelera consultas sem mudar o código.
 - Monitore o **Spark UI** e as **system tables de billing** para identificar clusters superdimensionados.
 
----
-
-## Estrutura sugerida do repositório
-
-```
-projeto/
-├── README.md
-├── assets/
-│   └── diagramas.svg
-├── notebooks/
-│   ├── ingestao.py
-│   ├── transformacao.py
-│   └── pipeline_declarativo.py
-├── databricks.yml
-└── tests/
-```
-
 ## Referências
 
 - [Databricks — documentação oficial](https://docs.databricks.com/)
@@ -529,4 +512,7 @@ projeto/
 
 ---
 
-*Anotações de estudo produzidas para portfólio pessoal de projetos de dados na Databricks, com exemplos e diagramas autorais.*
+### 👨‍💻 Autoria e Notas Finais
+
+* **Por:** Enner Sebastião Garcia
+* **Nota:** Todas as imagens foram produzidas por IA.
